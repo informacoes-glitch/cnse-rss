@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+<title>CNSE - Notícias</title>
+<link>https://www.cnse.scmp.pt</link>
+<description>Últimas notícias do Colégio de Nossa Senhora da Esperança</description>
+<language>pt-pt</language>
+
+<item>
+<title>TÍTULO DA NOTÍCIA 1</title>
+<link>LINK COMPLETO DA NOTÍCIA 1</link>
+<description>RESUMO DA NOTÍCIA 1</description>
+<pubDate>Fri, 14 Feb 2026 10:00:00 GMT</pubDate>
+</item>
+
+<item>
+<title>TÍTULO DA NOTÍCIA 2</title>
+<link>LINK COMPLETO DA NOTÍCIA 2</link>
+<description>RESUMO DA NOTÍCIA 2</description>
+<pubDate>Thu, 13 Feb 2026 10:00:00 GMT</pubDate>
+</item>
+
+</channel>
+</rss>
